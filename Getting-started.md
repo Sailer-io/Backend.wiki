@@ -95,5 +95,5 @@ php artisan db:seed
 Finally, don't forget to correct permissions:
 
 ```bash
-sudo chown -R www-data:www-data /var/www/fludia
+sudo chown -R www-data:www-data /var/www/sailer
 ```
